@@ -1,5 +1,5 @@
 cask "bsync" do
-  version "1.0.1"
+  version "1.0.2"
   sha256 :no_check
 
   url "https://github.com/kasinath-tech/BSync/releases/download/v#{version}/BSync-macOS.dmg"
