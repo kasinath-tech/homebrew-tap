@@ -9,7 +9,8 @@ cask "bsync" do
 
   app "BSync.app"
 
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/BSync.app"]
+  postflight_steps do
+    system_command "/usr/bin/xattr",
+                   args: ["-cr", "#{appdir}/BSync.app"]
   end
 end
