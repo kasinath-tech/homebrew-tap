@@ -8,4 +8,9 @@ cask "bsync" do
   homepage "https://github.com/kasinath-tech/BSync"
 
   app "BSync.app"
+
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-cr", "#{appdir}/BSync.app"]
+  end
 end
