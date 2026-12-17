@@ -1,6 +1,6 @@
 cask "bsync" do
-  version "1.0.9"
-  sha256 "ad959d46580004bd4e2d5e94abbe8a69d35ad7d491ea181ad934ec56c046120a"
+  version "2.0.0"
+  sha256 "aa37775d1cccbfe9499cdc4c943461e9ee8a28f6546c1efa4fa02a0dc3b58f95"
 
   url "https://github.com/kasinath-tech/BSync/releases/download/v#{version}/BSync-macOS.dmg"
   name "BSync"
